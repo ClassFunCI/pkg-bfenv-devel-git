@@ -1,17 +1,23 @@
 # Maintainer: John Sanpe <sanpeqf@gmail.com>
+# Maintainer: BigfootACA <bigfoot@classfun.cn>
+
 pkgname=bfenv-devel-git
 _gitname=bfenv
-pkgver=r17.905a1ab
-pkgrel=1
+pkgver=r22.ec6eb82
+pkgrel=2
 pkgdesc="An open source development library"
-arch=(any)
+arch=(x86_64 i686 pentium4 arm armv6h armv7h aarch64)
 url="https://github.com/openbfdev/bfenv.git"
-branch="devel"
-license=('GPL')
-depends=('bfdev-devel-git')
-makedepends=('git' 'cmake' 'gcc' 'fakeroot' 'bfdev-devel-git')
-source=("${_gitname}::git+${url}#branch=${branch}")
+_branch="devel"
+license=('GPL-3.0-or-later' 'LGPL-3.0-or-later')
+depends=('bfdev-devel')
+makedepends=('git' 'cmake' 'gcc' 'fakeroot')
+source=("${_gitname}::git+${url}#branch=${_branch}")
 md5sums=('SKIP')
+provides=(bfenv-devel bfenv)
+conflicts=(bfenv-devel bfenv)
+replaces=(bfenv-devel bfenv)
+options=(staticlibs)
 
 pkgver() {
 	cd "${srcdir}/${_gitname}"
