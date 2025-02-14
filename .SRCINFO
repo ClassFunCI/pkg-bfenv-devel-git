@@ -24,7 +24,7 @@ pkgbase = bfenv-devel-git
 	replaces = bfenv-devel
 	replaces = bfenv
 	options = staticlibs
-	source = bfenv::git+https://github.com/openbfdev/bfenv.git#branch=devel
+	source = bfenv::git+https://gitea.classfun.cn:4443/mirrors/bfenv.git#branch=devel
 	md5sums = SKIP
 
 pkgname = bfenv-devel-git

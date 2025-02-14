@@ -12,7 +12,7 @@ _branch="devel"
 license=('GPL-3.0-or-later' 'LGPL-3.0-or-later')
 depends=('bfdev-devel')
 makedepends=('git' 'cmake' 'gcc' 'fakeroot')
-source=("${_gitname}::git+${url}#branch=${_branch}")
+source=("${_gitname}::git+https://gitea.classfun.cn:4443/mirrors/bfenv.git#branch=${_branch}")
 md5sums=('SKIP')
 provides=(bfenv-devel bfenv)
 conflicts=(bfenv-devel bfenv)
